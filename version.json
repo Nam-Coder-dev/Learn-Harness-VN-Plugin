@@ -1,0 +1,12 @@
+{
+  "plugins": {
+    "adaptive-quiz": {
+      "version": "0.3.0",
+      "url": "https://github.com/Nam-Coder-dev/Learn-Harness-VN-Plugin/releases/tag/adaptive-quiz-0.3.0",
+      "notes": {
+        "en": "Answer choices are shuffled in Quiz Bank drills, like the original AdaptiveQuiz app. The plugin now tells you when a new version is out.",
+        "vi": "Các đáp án được xáo trộn khi luyện tập trong Ngân hàng câu hỏi, giống ứng dụng AdaptiveQuiz gốc. Plugin giờ báo cho bạn khi có phiên bản mới."
+      }
+    }
+  }
+}
