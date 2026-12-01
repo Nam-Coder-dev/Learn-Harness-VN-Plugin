@@ -1,11 +1,11 @@
 {
   "plugins": {
     "adaptive-quiz": {
-      "version": "0.3.0",
-      "url": "https://github.com/Nam-Coder-dev/Learn-Harness-VN-Plugin/releases/tag/adaptive-quiz-0.3.0",
+      "version": "0.5.2",
+      "url": "https://github.com/Nam-Coder-dev/Learn-Harness-VN-Plugin/releases/tag/adaptive-quiz-0.5.2",
       "notes": {
-        "en": "Answer choices are shuffled in Quiz Bank drills, like the original AdaptiveQuiz app. The plugin now tells you when a new version is out.",
-        "vi": "Các đáp án được xáo trộn khi luyện tập trong Ngân hàng câu hỏi, giống ứng dụng AdaptiveQuiz gốc. Plugin giờ báo cho bạn khi có phiên bản mới."
+        "en": "AdaptQuiz is now the full AdaptiveQuiz app from Gemini Canvas: same login, progress, leaderboards and bank updates, so you can switch between Canvas and LearnHarness freely. New: a Report Error button on each question to flag a wrong answer or explanation.",
+        "vi": "AdaptQuiz giờ là ứng dụng AdaptiveQuiz đầy đủ từ Gemini Canvas: cùng tài khoản, tiến độ, bảng xếp hạng và cập nhật ngân hàng câu hỏi, nên bạn có thể chuyển qua lại giữa Canvas và LearnHarness. Mới: nút Báo lỗi ở mỗi câu hỏi để báo đáp án hoặc giải thích sai."
       }
     }
   }
